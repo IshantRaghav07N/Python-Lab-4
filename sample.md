@@ -1,47 +1,43 @@
-# FPL21: Sample Input / Output Pairs
+# FPL20: Sample Input / Output Pairs
 
-## Sample 1 (With Missing Values)
-### Input
-5
-Math 80
-Math NA
-Science 70
-Science 90
-Math NA
-
-### Output
-Missing Values Filled: 2
-Math: 80.00
-Science: 80.00
-
----
-
-## Sample 2 (No Missing Values)
+## Sample 1 (Eligible Students & Tied Marks)
 ### Input
 4
-A 10
-B 20
-A 30
-B 40
+Riya 85 90
+Kabir 85 80
+Aman 72 78
+Neha 90 95
 
 ### Output
-Missing Values Filled: 0
-A: 20.00
-B: 30.00
+Neha 90 95
+Kabir 85 80
+Riya 85 90
+Aman 72 78
+Total Eligible: 4
 
 ---
 
-## Sample 3 (Multiple Categories & Missing Entries)
+## Sample 2 (Mixed Eligibility — Marks & Attendance Check)
 ### Input
-6
-Sales 100
-Sales 200
-Sales NA
-HR 50
-HR NA
-Sales 150
+4
+Arjun 60 75
+Simran 92 65
+Dev 58 88
+Tara 75 75
 
 ### Output
-Missing Values Filled: 2
-HR: 50.00
-Sales: 150.00
+Tara 75 75
+Arjun 60 75
+Total Eligible: 2
+
+---
+
+## Sample 3 (No Eligible Students)
+### Input
+3
+Pooja 55 80
+Karan 78 70
+Meera 45 60
+
+### Output
+No Eligible Students
